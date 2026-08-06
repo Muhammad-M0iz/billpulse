@@ -16,6 +16,8 @@ from app.api.v1.endpoints import (
 from app.core.config import settings
 from app.core.exceptions import setup_exception_handlers
 
+import utils.transport
+import utils.session
 app = FastAPI()
 api_router = APIRouter()
 
